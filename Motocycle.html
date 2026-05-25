@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Motorcycles Page - TURPOTIC</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html" class="active">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <main class="hero-split">
+        <div class="left-dark">
+            <div class="content-wrapper">
+                <h1>PRECISION <br> TWO-WHEELS.</h1>
+                <p>Curated selection of performance engineering and timeless aesthetics. From Italian speedsters to custom cruisers.</p>
+                <button class="btn-get-started">Get Started</button>
+            </div>
+        </div>
+        <div class="right-light">
+            <div class="content-wrapper">
+                <h2>Sell your <br> <span class="blue-text">Motorcycle</span></h2>
+            </div>
+        </div>
+        <img src="Media/3a96d85bf4c21c001f8c739dad15537a0b7a94a1.png" alt="Blue Sport Bike" class="centered-car">
+    </main>
+
+    <section class="cars-section">
+        <div class="filters-container">
+            <div class="filters-row-top">
+                <div class="filter-group categories">
+                    <button class="filter-btn active">All Models</button>
+                    <button class="filter-btn">Electric</button>
+                    <button class="filter-btn">Grand Touring</button>
+                    <button class="filter-btn">Super Sport</button>
+                    <button class="filter-btn">Luxury SUV</button>
+                </div>
+            </div>
+            <div class="filters-row-bottom">
+                <div class="filter-group dropdowns">
+                    <div class="dropdown">
+                        <button class="dropdown-btn">Brand: All <i class="fa-solid fa-chevron-down arrow"></i></button>
+                    </div>
+                    <div class="dropdown">
+                        <button class="dropdown-btn">Price: High to Low <i class="fa-solid fa-arrow-up-down arrow"></i></button>
+                    </div>
+                    <div class="results-count">Showing 24 Results</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cars-grid">
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/6b0a5d917d713b0803d5f205be89306cc2ace12f.png" alt="SPORT BIKE" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$28,500</span>
+                        <div class="cart-icon-card" data-bike="Ducati Panigale V4" data-price="$28,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">DUCATI PANIGALE V4</h3>
+                    <p class="car-subtitle">ITALIAN LEGEND | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 2.8s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 210 HP</span>
+                    </div>
+                    <button class="view-details-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/4f7d85d333a25593772713bb7e4dc4c8456fcba9.png" alt="SPORT BIKE" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$32,900</span>
+                        <div class="cart-icon-card" data-bike="BMW S1000 RR" data-price="$32,900">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">BMW S1000 RR</h3>
+                    <p class="car-subtitle">GERMAN ENGINEERING | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 2.9s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 205 HP</span>
+                    </div>
+                    <button class="view-details-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/33ed3420927d3b3241bbf1249affc9e7972b8740.png" alt="SPORT BIKE" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$24,500</span>
+                        <div class="cart-icon-card" data-bike="Yamaha R1M" data-price="$24,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">YAMAHA R1M</h3>
+                    <p class="car-subtitle">JAPANESE PERFORMANCE | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.0s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 198 HP</span>
+                    </div>
+                    <button class="view-details-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/87f27aec09fbab093b2504988acb4fafb145babe.png" alt="CRUISER" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$19,900</span>
+                        <div class="cart-icon-card" data-bike="Harley Davidson" data-price="$19,900">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">HARLEY FAT BOY</h3>
+                    <p class="car-subtitle">AMERICAN CRUISER | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.8s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 95 HP</span>
+                    </div>
+                    <button class="view-details-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/f12ea532125dcfc937ae0cf0a5a3b3458ddfd151.png" alt="SPORT BIKE" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$44,500</span>
+                        <div class="cart-icon-card" data-bike="Kawasaki H2" data-price="$44,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">KAWASAKI NINJA H2</h3>
+                    <p class="car-subtitle">SUPERCHARGED | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 2.5s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 310 HP</span>
+                    </div>
+                    <button class="view-details-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/6b0a5d917d713b0803d5f205be89306cc2ace12f.png" alt="ADVENTURE" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$22,900</span>
+                        <div class="cart-icon-card" data-bike="Triumph Tiger" data-price="$22,900">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">TRIUMPH TIGER 1200</h3>
+                    <p class="car-subtitle">ADVENTURE READY | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.4s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 148 HP</span>
+                    </div>
+                    <button class="view-details-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pagination-container">
+            <button class="explore-btn">EXPLORE MORE INVENTORY <i class="fa-solid fa-arrow-right-long"></i></button>
+            <div class="page-number">PAGE 1 OF 4</div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Sale</a></li>
+                    <li><a href="#">Rent</a></li>
+                    <li><a href="#">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

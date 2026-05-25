@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Account - TURPOTIC</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .account-hero {
+            background: linear-gradient(135deg, #0c1730 0%, #1a2a4a 100%);
+            padding: 100px 60px 60px;
+            text-align: center;
+            color: white;
+        }
+        .account-hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .account-container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 60px;
+        }
+        .account-card {
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .account-tabs {
+            display: flex;
+            border-bottom: 1px solid #eee;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 18px;
+            background: none;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            color: #8fa0bc;
+        }
+        .tab-btn.active {
+            color: #4b6cff;
+            border-bottom: 3px solid #4b6cff;
+        }
+        .tab-content {
+            padding: 40px;
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .form-group {
+            margin-bottom: 25px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #1a2a4a;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #e0e5ec;
+            border-radius: 16px;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+        .form-group input:focus {
+            border-color: #4b6cff;
+        }
+        .form-btn {
+            background: #0c1730;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+        .form-btn:hover {
+            background: #4b6cff;
+        }
+        .profile-info {
+            text-align: center;
+        }
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            background: #4b6cff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+        .profile-avatar i {
+            font-size: 50px;
+            color: white;
+        }
+        .profile-name {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+        .profile-email {
+            color: #8fa0bc;
+            margin-bottom: 30px;
+        }
+        .logout-btn {
+            background: transparent;
+            border: 1px solid #ff6b6b;
+            color: #ff6b6b;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .logout-btn:hover {
+            background: #ff6b6b;
+            color: white;
+        }
+        .welcome-message {
+            background: #e8f0fe;
+            padding: 15px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            .account-container {
+                padding: 0 25px;
+            }
+            .tab-content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <section class="account-hero">
+        <h1>My <span class="blue-text">Account</span></h1>
+        <p>Manage your profile and preferences</p>
+    </section>
+
+    <div class="account-container">
+        <div class="account-card">
+            <div class="account-tabs">
+                <button class="tab-btn active" data-tab="login">Login</button>
+                <button class="tab-btn" data-tab="signup">Sign Up</button>
+                <button class="tab-btn" data-tab="profile">Profile</button>
+            </div>
+
+            <div class="tab-content active" id="loginTab">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    </div>
+                    <button type="submit" class="form-btn">Login</button>
+                </form>
+                <p style="text-align: center; margin-top: 20px; font-size: 12px; color: #8fa0bc;">
+                    Demo: Any email & password works
+                </p>
+            </div>
+
+            <div class="tab-content" id="signupTab">
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="signupName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="signupPassword" placeholder="Create a password" required>
+                    </div>
+                    <button type="submit" class="form-btn">Create Account</button>
+                </form>
+            </div>
+
+            <div class="tab-content" id="profileTab">
+                <div class="profile-info">
+                    <div class="profile-avatar">
+                        <i class="fa-regular fa-user"></i>
+                    </div>
+                    <div class="profile-name" id="profileName">Guest User</div>
+                    <div class="profile-email" id="profileEmail">Not logged in</div>
+                    <div class="welcome-message" id="welcomeMessage">
+                        👋 Login or Sign up to access your profile
+                    </div>
+                    <button class="logout-btn" id="logoutBtn">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="BuyCar.html">Sale</a></li>
+                    <li><a href="rent.html">Rent</a></li>
+                    <li><a href="Motocycle.html">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentUser = JSON.parse(localStorage.getItem('currentUser')) || null;
+        
+        function updateProfileDisplay() {
+            const profileName = document.getElementById('profileName');
+            const profileEmail = document.getElementById('profileEmail');
+            const welcomeMessage = document.getElementById('welcomeMessage');
+            
+            if (currentUser) {
+                profileName.textContent = currentUser.name;
+                profileEmail.textContent = currentUser.email;
+                welcomeMessage.innerHTML = `🎉 Welcome back, ${currentUser.name}! Ready to find your next dream car?`;
+            } else {
+                profileName.textContent = 'Guest User';
+                profileEmail.textContent = 'Not logged in';
+                welcomeMessage.innerHTML = '👋 Login or Sign up to access your profile';
+            }
+        }
+        
+        function updateTabsAfterLogin() {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelector('.tab-btn[data-tab="profile"]').classList.add('active');
+            document.getElementById('profileTab').classList.add('active');
+        }
+        
+        document.getElementById('loginForm')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            if (email && password) {
+                currentUser = { name: email.split('@')[0], email: email };
+                localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                updateProfileDisplay();
+                updateTabsAfterLogin();
+                alert(`✅ Welcome back, ${currentUser.name}!`);
+            }
+        });
+        
+        document.getElementById('signupForm')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('signupName').value;
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+            
+            if (name && email && password) {
+                currentUser = { name: name, email: email };
+                localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                updateProfileDisplay();
+                updateTabsAfterLogin();
+                alert(`🎉 Account created successfully! Welcome, ${name}!`);
+            }
+        });
+        
+        document.getElementById('logoutBtn')?.addEventListener('click', () => {
+            currentUser = null;
+            localStorage.removeItem('currentUser');
+            updateProfileDisplay();
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelector('.tab-btn[data-tab="login"]').classList.add('active');
+            document.getElementById('loginTab').classList.add('active');
+            alert('👋 You have been logged out.');
+        });
+        
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.getAttribute('data-tab');
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+                btn.classList.add('active');
+                if (tabId === 'login') document.getElementById('loginTab').classList.add('active');
+                if (tabId === 'signup') document.getElementById('signupTab').classList.add('active');
+                if (tabId === 'profile') document.getElementById('profileTab').classList.add('active');
+            });
+        });
+        
+        updateProfileDisplay();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>TURPOTIC GALLERY</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <section class="hero">
+        <img src="Media/BlueCar.jpg" class="car-bg" alt="Car Background">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <div class="tag">EVOLUTION OF SPEED</div>
+            <h1>PRECISION <br><span>MOTION</span></h1>
+            <p>A curated gallery of automotive masterpieces. Where engineering excellence meets unparalleled aesthetic design.</p>
+            <div class="buttons">
+                <a href="#" class="btn dark">Explore Collection</a>
+                <a href="#" class="btn light">Book Appraisal</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="path-section">
+        <div class="section-title">
+            <h2>SELECT YOUR PATH</h2>
+            <p>Tailored experiences for every enthusiast</p>
+        </div>
+        <div class="path-cards">
+            <div class="path-card">
+                <img src="Media/67a6b6e0c41f33be16801a724d1a7972e716f3fe.jpg" alt="">
+                <div class="path-overlay"></div>
+                <div class="path-content">
+                    <h3>Buy</h3>
+                    <p>Invest timeless engineering</p>
+                    <span>→</span>
+                </div>
+            </div>
+            <div class="path-card">
+                <img src="Media/642ee0f905c806accd1fa05534e552619d778042.jpg" alt="">
+                <div class="path-overlay"></div>
+                <div class="path-content">
+                    <h3>Rent</h3>
+                    <p>Thrill, on your terms</p>
+                    <span>→</span>
+                </div>
+            </div>
+            <div class="path-card">
+                <img src="Media/216dfbfe2408e5cffad57a90a2b06651ed7ac253 (2).jpg" alt="">
+                <div class="path-overlay"></div>
+                <div class="path-content">
+                    <h3>Motorcycles</h3>
+                    <p>Two wheels, pure adrenaline</p>
+                    <span>→</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-gallery">
+        <h1 class="section-title">Featured Gallery.</h1>
+        <div class="gallery-wrapper">
+            <div class="main-card">
+                <img src="Media/BlueCar.jpg" alt="car">
+                <div class="main-overlay"></div>
+                <span class="badge">NEW ARRIVAL</span>
+                <div class="main-content">
+                    <h2>Lamborghini Aventador</h2>
+                    <div class="bottom-row">
+                        <div class="specs">
+                            <span><i class="fa-solid fa-gauge-high"></i> 330 KM/H</span>
+                            <span><i class="fa-solid fa-bolt"></i> ELECTRIC</span>
+                        </div>
+                        <div class="price">$249,000</div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-side">
+                <div class="bike-card">
+                    <div class="bike-image">
+                        <img src="Media/77fe7a943dcb19953b72b5b0eb25a3200cb5c7e8.jpg" alt="bike">
+                    </div>
+                    <div class="bike-content">
+                        <h3>PHANTOM X-Rider</h3>
+                        <p>Custom built urban performance.</p>
+                        <h4>$32,500</h4>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <h3>VINTAGE PRESTIGE</h3>
+                    <p>Certified 1968 restorations.</p>
+                    <a href="#">VIEW COLLECTION <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="BuyCar.html">Sale</a></li>
+                    <li><a href="rent.html">Rent</a></li>
+                    <li><a href="Motocycle.html">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

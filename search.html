@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Search - TURPOTIC</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .search-hero {
+            background: linear-gradient(135deg, #0c1730 0%, #1a2a4a 100%);
+            padding: 120px 60px 80px;
+            text-align: center;
+            color: white;
+        }
+        .search-hero h1 {
+            font-size: 48px;
+            margin-bottom: 30px;
+        }
+        .search-box-large {
+            max-width: 700px;
+            margin: 0 auto;
+            display: flex;
+            background: white;
+            border-radius: 60px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        .search-box-large input {
+            flex: 1;
+            padding: 20px 30px;
+            border: none;
+            font-size: 16px;
+            outline: none;
+            font-family: 'Poppins', sans-serif;
+        }
+        .search-box-large button {
+            background: #4b6cff;
+            border: none;
+            padding: 0 35px;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .search-box-large button:hover {
+            background: #3a5ae0;
+        }
+        .search-results {
+            max-width: 100%;
+            margin: 60px auto;
+            padding: 0 60px;
+        }
+        .results-title {
+            font-size: 20px;
+            margin-bottom: 30px;
+            color: #1a2a4a;
+        }
+        .no-results {
+            text-align: center;
+            padding: 60px;
+            color: #8fa0bc;
+        }
+        .recent-searches {
+            max-width: 100%;
+            margin: 40px auto;
+            padding: 0 60px;
+        }
+        .recent-searches h3 {
+            font-size: 18px;
+            color: #4a5e80;
+            margin-bottom: 20px;
+        }
+        .recent-tags {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .recent-tag {
+            background: #e9effd;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .recent-tag:hover {
+            background: #4b6cff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <section class="search-hero">
+        <h1>Find Your <span class="blue-text">Perfect Ride</span></h1>
+        <div class="search-box-large">
+            <input type="text" id="searchInput" placeholder="Search by model, brand, or keyword... e.g., 911, Ferrari, Electric">
+            <button id="searchBtn"><i class="fa-solid fa-search"></i></button>
+        </div>
+    </section>
+
+    <div class="recent-searches">
+        <h3><i class="fa-regular fa-clock"></i> Recent Searches</h3>
+        <div class="recent-tags">
+            <span class="recent-tag" data-search="911">911 Carrera</span>
+            <span class="recent-tag" data-search="Ferrari">Ferrari</span>
+            <span class="recent-tag" data-search="Electric">Electric</span>
+            <span class="recent-tag" data-search="SUV">Luxury SUV</span>
+            <span class="recent-tag" data-search="Motorcycle">Motorcycle</span>
+        </div>
+    </div>
+
+    <section class="search-results" id="searchResults">
+        <div class="results-title" id="resultsTitle">Showing results for ""</div>
+        <div class="cars-grid" id="resultsGrid">
+            <div class="no-results">🔍 Start typing to search for vehicles</div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="BuyCar.html">Sale</a></li>
+                    <li><a href="rent.html">Rent</a></li>
+                    <li><a href="Motocycle.html">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        const vehiclesData = [
+            { name: "911 Carrera S", brand: "Porsche", type: "Sport", price: "$148,500", img: "Media/679887865e6c54ffc268d72379c406d5e9b893f7.png", specs: "4.5s | 503 HP", year: "2024" },
+            { name: "F8 Tributo", brand: "Ferrari", type: "Super Sport", price: "$276,000", img: "Media/195cf80cb86f164a0b5a3dd99a0d0b0d50c56d08.png", specs: "3.8s | 710 HP", year: "2024" },
+            { name: "RS E-Tron GT", brand: "Audi", type: "Electric", price: "$139,900", img: "Media/46271c9bce648092196bfafe80ef6aac32bba02f.png", specs: "3.1s | 637 HP", year: "2024" },
+            { name: "Vantage V8", brand: "Aston Martin", type: "Grand Touring", price: "$165,500", img: "Media/b68a8300afa2665526c4138ad7692ef0b3af0448.png", specs: "3.5s | 503 HP", year: "2024" },
+            { name: "Cayman GT4", brand: "Porsche", type: "Sport", price: "$102,500", img: "Media/c600c66a1925c619335e850fb99933584f1b157c.png", specs: "4.2s | 414 HP", year: "2024" },
+            { name: "Huracán ST", brand: "Lamborghini", type: "Super Sport", price: "$104,500", img: "Media/f2d1bdde0617b4c9ab9de8e4ac87691d459cf26e.png", specs: "3.2s | 631 HP", year: "2024" },
+            { name: "Ducati Panigale V4", brand: "Ducati", type: "Motorcycle", price: "$28,500", img: "Media/6b0a5d917d713b0803d5f205be89306cc2ace12f.png", specs: "2.8s | 210 HP", year: "2024" },
+            { name: "BMW S1000 RR", brand: "BMW", type: "Motorcycle", price: "$32,900", img: "Media/4f7d85d333a25593772713bb7e4dc4c8456fcba9.png", specs: "2.9s | 205 HP", year: "2024" }
+        ];
+
+        function performSearch(query) {
+            const resultsContainer = document.getElementById('resultsGrid');
+            const resultsTitle = document.getElementById('resultsTitle');
+            
+            if (!query || query.trim() === '') {
+                resultsTitle.textContent = 'Showing results for ""';
+                resultsContainer.innerHTML = '<div class="no-results">🔍 Start typing to search for vehicles</div>';
+                return;
+            }
+            
+            const searchTerm = query.toLowerCase().trim();
+            const filtered = vehiclesData.filter(v => 
+                v.name.toLowerCase().includes(searchTerm) ||
+                v.brand.toLowerCase().includes(searchTerm) ||
+                v.type.toLowerCase().includes(searchTerm)
+            );
+            
+            resultsTitle.textContent = `Showing ${filtered.length} results for "${searchTerm}"`;
+            
+            if (filtered.length === 0) {
+                resultsContainer.innerHTML = '<div class="no-results">😔 No vehicles found. Try "Porsche", "Ferrari", or "Electric"</div>';
+                return;
+            }
+            
+            resultsContainer.innerHTML = filtered.map(car => `
+                <div class="car-card">
+                    <div class="car-image-wrapper">
+                        <img src="${car.img}" alt="${car.name}" class="car-img">
+                        <div class="price-cart-group">
+                            <span class="price-tag">${car.price}</span>
+                            <div class="cart-icon-card" data-car="${car.name}" data-price="${car.price}">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-title">${car.name}</h3>
+                        <p class="car-subtitle">${car.brand} | ${car.year}</p>
+                        <div class="specs-container">
+                            <span class="spec-badge"><i class="fa-regular fa-clock"></i> ${car.specs.split('|')[0]}</span>
+                            <span class="spec-badge"><i class="fa-solid fa-bolt"></i> ${car.specs.split('|')[1] || car.specs}</span>
+                        </div>
+                        <button class="view-details-btn">VIEW DETAILS</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+        
+        document.getElementById('searchBtn').addEventListener('click', () => {
+            const query = document.getElementById('searchInput').value;
+            performSearch(query);
+        });
+        
+        document.getElementById('searchInput').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') performSearch(e.target.value);
+        });
+        
+        document.querySelectorAll('.recent-tag').forEach(tag => {
+            tag.addEventListener('click', () => {
+                const search = tag.getAttribute('data-search');
+                document.getElementById('searchInput').value = search;
+                performSearch(search);
+            });
+        });
+    </script>
+</body>
+</html>

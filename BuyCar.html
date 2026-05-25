@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>BuyCar Page</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html" class="active">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <main class="hero-split">
+        <div class="left-dark">
+            <div class="content-wrapper">
+                <h1>Find your <br> Dream Car</h1>
+                <p>Discover premium vehicles tailored to your lifestyle. Performance, luxury, and reliability — all in one place.</p>
+                <button class="btn-get-started">Get Started</button>
+            </div>
+        </div>
+        <div class="right-light">
+            <div class="content-wrapper">
+                <h2>Sell your <br> <span class="blue-text">Car</span></h2>
+            </div>
+        </div>
+        <img src="Media/d1d91e43c1685735526891b02e504c40e388c715.png" alt="Blue Porsche" class="centered-car">
+    </main>
+
+    <section class="cars-section">
+        <div class="filters-container">
+            <div class="filters-row-top">
+                <div class="filter-group categories">
+                    <button class="filter-btn active">All Models</button>
+                    <button class="filter-btn">Electric</button>
+                    <button class="filter-btn">Grand Touring</button>
+                    <button class="filter-btn">Super Sport</button>
+                    <button class="filter-btn">Luxury SUV</button>
+                </div>
+            </div>
+            <div class="filters-row-bottom">
+                <div class="filter-group dropdowns">
+                    <div class="dropdown">
+                        <button class="dropdown-btn">Brand: All <i class="fa-solid fa-chevron-down arrow"></i></button>
+                    </div>
+                    <div class="dropdown">
+                        <button class="dropdown-btn">Price: High to Low <i class="fa-solid fa-arrow-up-down arrow"></i></button>
+                    </div>
+                    <div class="results-count">Showing 24 Results</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cars-grid">
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/679887865e6c54ffc268d72379c406d5e9b893f7.png" alt="911 Carrera S" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$148,500</span>
+                        <div class="cart-icon-card" data-car="911 Carrera S" data-price="$148,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">911 Carrera S</h3>
+                    <p class="car-subtitle">Heritage Silver | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 4.5s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 503 HP</span>
+                    </div>
+                    <button class="view-details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/195cf80cb86f164a0b5a3dd99a0d0b0d50c56d08.png" alt="F8 Tributo" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$276,000</span>
+                        <div class="cart-icon-card" data-car="F8 Tributo" data-price="$276,000">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">F8 Tributo</h3>
+                    <p class="car-subtitle">Rosso Corsa | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.8s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 710 HP</span>
+                    </div>
+                    <button class="view-details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/46271c9bce648092196bfafe80ef6aac32bba02f.png" alt="RS E-Tron GT" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$139,900</span>
+                        <div class="cart-icon-card" data-car="RS E-Tron GT" data-price="$139,900">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">RS E-Tron GT</h3>
+                    <p class="car-subtitle">Electric | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.1s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 637 HP</span>
+                    </div>
+                    <button class="view-details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/b68a8300afa2665526c4138ad7692ef0b3af0448.png" alt="Vantage V8" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$165,500</span>
+                        <div class="cart-icon-card" data-car="Vantage V8" data-price="$165,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">Vantage V8</h3>
+                    <p class="car-subtitle">British Racing | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.5s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 503 HP</span>
+                    </div>
+                    <button class="view-details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/c600c66a1925c619335e850fb99933584f1b157c.png" alt="Cayman GT4" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$102,500</span>
+                        <div class="cart-icon-card" data-car="Cayman GT4" data-price="$102,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">Cayman GT4</h3>
+                    <p class="car-subtitle">Track Ready | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 4.2s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 414 HP</span>
+                    </div>
+                    <button class="view-details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image-wrapper">
+                    <img src="Media/f2d1bdde0617b4c9ab9de8e4ac87691d459cf26e.png" alt="Huracán ST" class="car-img">
+                    <div class="price-cart-group">
+                        <span class="price-tag">$104,500</span>
+                        <div class="cart-icon-card" data-car="Huracán ST" data-price="$104,500">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <h3 class="car-title">Huracán ST</h3>
+                    <p class="car-subtitle">Italian Legend | 2024</p>
+                    <div class="specs-container">
+                        <span class="spec-badge"><i class="fa-regular fa-clock"></i> 3.2s</span>
+                        <span class="spec-badge"><i class="fa-solid fa-bolt"></i> 631 HP</span>
+                    </div>
+                    <button class="view-details-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pagination-container">
+            <button class="explore-btn">Explore More Inventory <i class="fa-solid fa-arrow-right-long"></i></button>
+            <div class="page-number">Page 1 of 4</div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Sale</a></li>
+                    <li><a href="#">Rent</a></li>
+                    <li><a href="#">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

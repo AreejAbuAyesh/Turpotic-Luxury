@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rent Cars - TURPOTIC</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html" class="active">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <main class="hero-rent">
+        <div class="hero-rent-left">
+            <span class="badge-fleet">PREMIUM PERFORMANCE FLEET</span>
+            <h1>Rent the <br><span class="blue-text">Extraordinary</span></h1>
+            <p>A curated gallery of automotive masterpieces. Where engineering excellence meets unparalleled aesthetic design.</p>
+            <div class="hero-rent-actions">
+                <button class="btn-explore-fleet">Explore Fleet</button>
+                <button class="btn-view-concierge">View Concierge</button>
+            </div>
+        </div>
+        <div class="hero-rent-right">
+            <img src="Media/3400ae2c829593e21da72215d318e5a89f61c28f.png" alt="Mercedes G-Class" class="hero-gwagon-img">
+        </div>
+    </main>
+
+    <section class="rent-section">
+        <div class="rent-filters-container">
+            <div class="rent-categories">
+                <button class="filter-btn active">ALL VEHICLES</button>
+                <button class="filter-btn">SPORT</button>
+                <button class="filter-btn">EXECUTIVE</button>
+                <button class="filter-btn">OFF-ROAD</button>
+            </div>
+            <div class="results-count">SHOWING 24 RESULTS</div>
+        </div>
+
+        <div class="rent-grid">
+            <div class="rent-card">
+                <div class="rent-image-wrapper">
+                    <img src="Media/679887865e6c54ffc268d72379c406d5e9b893f7.png" alt="911 CARRERA S" class="rent-car-img">
+                </div>
+                <div class="rent-info">
+                    <div class="rent-title-row">
+                        <div>
+                            <h3 class="car-title">911 CARRERA S</h3>
+                            <p class="car-subtitle">HERITAGE SILVER | 2024</p>
+                        </div>
+                        <div class="rent-price-tag">
+                            <span class="price-amount">$450</span>
+                            <span class="price-period">PER DAY</span>
+                        </div>
+                    </div>
+                    
+                    <div class="rent-specs-table">
+                        <div class="spec-item">
+                            <span class="spec-label">WEEKLY RATE</span>
+                            <span class="spec-value">$2,800 <small>/ wk</small></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">TRANSMISSION</span>
+                            <span class="spec-value">PDK Auto</span>
+                        </div>
+                    </div>
+
+                    <div class="duration-selector">
+                        <span class="selector-label">SELECT DURATION</span>
+                        <div class="duration-buttons">
+                            <button class="duration-btn active">Daily</button>
+                            <button class="duration-btn">Weekly</button>
+                            <button class="duration-btn">Monthly</button>
+                        </div>
+                    </div>
+
+                    <button class="rent-now-btn">RENT NOW</button>
+                </div>
+            </div>
+
+            <div class="rent-card">
+                <div class="rent-image-wrapper">
+                    <img src="Media/195cf80cb86f164a0b5a3dd99a0d0b0d50c56d08.png" alt="F8 TRIBUTO" class="rent-car-img">
+                </div>
+                <div class="rent-info">
+                    <div class="rent-title-row">
+                        <div>
+                            <h3 class="car-title">F8 TRIBUTO</h3>
+                            <p class="car-subtitle">ROSSO CORSA | 2024</p>
+                        </div>
+                        <div class="rent-price-tag">
+                            <span class="price-amount">$850</span>
+                            <span class="price-period">PER DAY</span>
+                        </div>
+                    </div>
+                    
+                    <div class="rent-specs-table">
+                        <div class="spec-item">
+                            <span class="spec-label">WEEKLY RATE</span>
+                            <span class="spec-value">$5,500 <small>/ wk</small></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">TRANSMISSION</span>
+                            <span class="spec-value">7-Speed DCT</span>
+                        </div>
+                    </div>
+
+                    <div class="duration-selector">
+                        <span class="selector-label">SELECT DURATION</span>
+                        <div class="duration-buttons">
+                            <button class="duration-btn active">Daily</button>
+                            <button class="duration-btn">Weekly</button>
+                            <button class="duration-btn">Monthly</button>
+                        </div>
+                    </div>
+
+                    <button class="rent-now-btn">RENT NOW</button>
+                </div>
+            </div>
+
+            <div class="rent-card">
+                <div class="rent-image-wrapper">
+                    <img src="Media/b68a8300afa2665526c4138ad7692ef0b3af0448.png" alt="VANTAGE V8" class="rent-car-img">
+                </div>
+                <div class="rent-info">
+                    <div class="rent-title-row">
+                        <div>
+                            <h3 class="car-title">VANTAGE V8</h3>
+                            <p class="car-subtitle">BRITISH RACING | 2024</p>
+                        </div>
+                        <div class="rent-price-tag">
+                            <span class="price-amount">$750</span>
+                            <span class="price-period">PER DAY</span>
+                        </div>
+                    </div>
+                    
+                    <div class="rent-specs-table">
+                        <div class="spec-item">
+                            <span class="spec-label">WEEKLY RATE</span>
+                            <span class="spec-value">$4,800 <small>/ wk</small></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">TRANSMISSION</span>
+                            <span class="spec-value">8-Speed Auto</span>
+                        </div>
+                    </div>
+
+                    <div class="duration-selector">
+                        <span class="selector-label">SELECT DURATION</span>
+                        <div class="duration-buttons">
+                            <button class="duration-btn active">Daily</button>
+                            <button class="duration-btn">Weekly</button>
+                            <button class="duration-btn">Monthly</button>
+                        </div>
+                    </div>
+
+                    <button class="rent-now-btn">RENT NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-rent-section">
+        <div class="why-rent-container">
+            <div class="why-rent-cards">
+                <div class="features-mini-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h4>Full Coverage</h4>
+                    <p>Comprehensive premium insurance included with every high-end rental.</p>
+                </div>
+                <div class="features-mini-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h4>Concierge Delivery</h4>
+                    <p>We deliver your vehicle to your doorstep or airport terminal.</p>
+                </div>
+            </div>
+            <div class="why-rent-content">
+                <h2>WHY RENT FROM THE GALLERY?</h2>
+                <p>Our vehicles are more than machines—they are curated experiences. Each rental undergoes a 120-point precision check to ensure absolute performance and aesthetic perfection.</p>
+                <a href="#" class="learn-standards-link">LEARN ABOUT OUR STANDARDS</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Sale</a></li>
+                    <li><a href="#">Rent</a></li>
+                    <li><a href="#">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

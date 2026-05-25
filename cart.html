@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Cart - TURPOTIC</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cart-hero {
+            background: linear-gradient(135deg, #0c1730 0%, #1a2a4a 100%);
+            padding: 100px 60px 60px;
+            text-align: center;
+            color: white;
+        }
+        .cart-hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .cart-container {
+            max-width: 100%;
+            margin: 60px auto;
+            padding: 0 60px;
+        }
+        .cart-grid {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 40px;
+        }
+        .cart-items {
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 30px;
+        }
+        .cart-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .cart-item-img {
+            width: 100px;
+            height: 80px;
+            background: #f0f2f8;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .cart-item-img i {
+            font-size: 30px;
+            color: #4b6cff;
+        }
+        .cart-item-details {
+            flex: 1;
+        }
+        .cart-item-details h3 {
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+        .cart-item-details p {
+            font-size: 12px;
+            color: #8fa0bc;
+        }
+        .cart-item-price {
+            font-size: 20px;
+            font-weight: 800;
+            color: #4b6cff;
+        }
+        .cart-item-remove {
+            color: #ff6b6b;
+            cursor: pointer;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+        .cart-item-remove:hover {
+            transform: scale(1.1);
+        }
+        .empty-cart {
+            text-align: center;
+            padding: 60px;
+            color: #8fa0bc;
+        }
+        .cart-summary {
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 30px;
+            height: fit-content;
+        }
+        .cart-summary h3 {
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .summary-total {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0;
+            font-size: 20px;
+            font-weight: 800;
+            color: #4b6cff;
+        }
+        .checkout-btn {
+            width: 100%;
+            background: #0c1730;
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 30px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+        .checkout-btn:hover {
+            background: #4b6cff;
+        }
+        .clear-cart-btn {
+            width: 100%;
+            background: transparent;
+            border: 1px solid #ff6b6b;
+            color: #ff6b6b;
+            padding: 12px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .clear-cart-btn:hover {
+            background: #ff6b6b;
+            color: white;
+        }
+        @media (max-width: 992px) {
+            .cart-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="logo">TURPO<span>TIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+        </nav>
+        <div class="icons">
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="account.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">TURPO<span>TIC</span></div>
+            <div class="close-menu" id="closeMenu">&times;</div>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html">Home</a>
+            <a href="BuyCar.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="Motocycle.html">Motorcycles</a>
+            <hr>
+            <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="account.html"><i class="fa-regular fa-user"></i> Account</a>
+        </div>
+    </div>
+    <div class="overlay-menu" id="overlayMenu"></div>
+
+    <section class="cart-hero">
+        <h1>Your <span class="blue-text">Shopping Cart</span></h1>
+        <p>Review your selected vehicles</p>
+    </section>
+
+    <div class="cart-container">
+        <div class="cart-grid">
+            <div class="cart-items" id="cartItemsContainer">
+                <div class="empty-cart">🛒 Your cart is empty. Start adding some amazing vehicles!</div>
+            </div>
+            <div class="cart-summary" id="cartSummary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Tax (10%)</span>
+                    <span id="tax">$0</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="total">$0</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+                <button class="clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h1 class="logo">TURPO<span>TIC</span></h1>
+                <p class="description">Redefining the automotive experience through curated excellence and technical precision.</p>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">GALLERY</h3>
+                <ul class="footer-links">
+                    <li><a href="BuyCar.html">Sale</a></li>
+                    <li><a href="rent.html">Rent</a></li>
+                    <li><a href="Motocycle.html">Motorcycles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col list-col">
+                <h3 class="column-title">SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col copyright-col">
+                <p class="copyright-text">© 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        
+        function getNumericPrice(priceStr) {
+            return parseFloat(String(priceStr).replace(/[^0-9.-]/g, ''));
+        }
+        
+        function renderCart() {
+            const container = document.getElementById('cartItemsContainer');
+            const subtotalSpan = document.getElementById('subtotal');
+            const taxSpan = document.getElementById('tax');
+            const totalSpan = document.getElementById('total');
+            
+            if (!cart || cart.length === 0) {
+                container.innerHTML = '<div class="empty-cart">🛒 Your cart is empty. Start adding some amazing vehicles!</div>';
+                subtotalSpan.textContent = '$0';
+                taxSpan.textContent = '$0';
+                totalSpan.textContent = '$0';
+                return;
+            }
+            
+            let subtotal = 0;
+            container.innerHTML = cart.map((item, index) => {
+                const priceNum = getNumericPrice(item.price);
+                subtotal += priceNum;
+                return `
+                    <div class="cart-item">
+                        <div class="cart-item-img">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <div class="cart-item-details">
+                            <h3>${item.name}</h3>
+                            <p>Premium Vehicle</p>
+                        </div>
+                        <div class="cart-item-price">${item.price}</div>
+                        <div class="cart-item-remove" data-index="${index}">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            const tax = subtotal * 0.1;
+            const total = subtotal + tax;
+            
+            subtotalSpan.textContent = '$' + subtotal.toLocaleString();
+            taxSpan.textContent = '$' + tax.toLocaleString();
+            totalSpan.textContent = '$' + total.toLocaleString();
+            
+            document.querySelectorAll('.cart-item-remove').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const index = parseInt(btn.getAttribute('data-index'));
+                    cart.splice(index, 1);
+                    localStorage.setItem('cart', JSON.stringify(cart));
+                    localStorage.setItem('cartCount', cart.length);
+                    renderCart();
+                    if (typeof updateCartBadge === 'function') updateCartBadge();
+                });
+            });
+        }
+        
+        document.getElementById('clearCartBtn')?.addEventListener('click', () => {
+            cart = [];
+            localStorage.setItem('cart', JSON.stringify(cart));
+            localStorage.setItem('cartCount', 0);
+            renderCart();
+            alert('🛒 Cart cleared!');
+        });
+        
+        document.getElementById('checkoutBtn')?.addEventListener('click', () => {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+            } else {
+                alert('✅ Thank you for your purchase! Our team will contact you within 24 hours.');
+                cart = [];
+                localStorage.setItem('cart', JSON.stringify(cart));
+                localStorage.setItem('cartCount', 0);
+                renderCart();
+            }
+        });
+        
+        renderCart();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
